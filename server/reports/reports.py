@@ -7,7 +7,7 @@
     reports.py close ID           mark it handled
 
 Standard library only. A report is sent by Scorpio when the player presses
-Send after reading it (docs/plans/reports.md). IP addresses are never
+Send after reading it. IP addresses are never
 written down: they live in memory for the rate limit and are forgotten.
 Every request gets an HTTP answer after its body was read, so Caddy never
 sees a broken upstream (its error log would hold the caller's address).
